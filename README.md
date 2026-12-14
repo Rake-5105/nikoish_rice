@@ -75,3 +75,10 @@ git clone https://github.com/Rake-5105/arch-rice.git
 cd arch-rice
 ./install.sh
 { _ble_edit_exec_gexec__save_lastarg "$@"; } 4>&1 5>&2 &>/dev/null
+
+## Desktop Showcase
+
+![Desktop Showcase](screenshots/niko1sh.png)
+
+![Desktop Showcase](screenshots/nikoish.png)
+
