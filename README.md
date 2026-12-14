@@ -65,3 +65,13 @@ Credit belongs to the original developers of Hyprland,
 Ukishima, Quickshell, Skwd-wall and Kitty.
 
 Upstream software retains its original licensing terms.
+
+## Automated Installation
+
+Clone the repository and run the installer:
+
+```bash
+git clone https://github.com/Rake-5105/arch-rice.git
+cd arch-rice
+./install.sh
+{ _ble_edit_exec_gexec__save_lastarg "$@"; } 4>&1 5>&2 &>/dev/null
